@@ -2678,32 +2678,27 @@ html[lang="en"] .hero__title {
   }
 }
 
-/* ---------- 14.4 Nutzen für Einrichtungen ---------- */
+/* ---------- 14.4 Nutzen für Einrichtungen: freistehend wie die Grundsätze ---------- */
 
 .benefits {
   display: grid;
-  gap: 1rem;
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
-}
-
-.benefit {
-  padding: 1.1rem 1.25rem;
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
-  border-radius: var(--radius-sm);
-  background: var(--bg);
+  gap: 2rem 3rem;
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  max-width: 52rem;
 }
 
 .benefit__name {
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
 }
 
 .benefit__text {
-  margin-top: 0.4rem;
-  font-size: 1rem;
+  margin-top: 0.75rem;
+  font-size: 1.1875rem;
   line-height: 1.55;
-  color: var(--text-muted);
 }
 
 @media (min-width: 640px) {
