@@ -2495,6 +2495,27 @@ html[lang="en"] .hero__title {
   }
 }
 
+/* Partner werden: mittig im freien Feld neben der letzten Zielgruppe */
+.who-partner {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.who-partner__text {
+  max-width: 30rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+
+.who-partner .btn svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
 /* ---------- 14.4 Nutzen für Einrichtungen: freistehend wie die Grundsätze ---------- */
 
 .benefits {
