@@ -132,9 +132,19 @@
 
         <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
           <ul class="site-nav__list">
-            <li><a href="#was-kann-digibeg">Was kann digibeg?</a></li>
-            <li><a href="#fuer-wen">Für Nutzer</a></li>
-            <li><a href="#einrichtungen">Für Begleiter</a></li>
+            <li><a href="#was-kann-digibeg">Die App</a></li>
+            <li class="site-nav__group">
+              <button class="site-nav__trigger" type="button" aria-expanded="false" aria-controls="nav-fuer-wen">Für wen?<svg class="site-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+              <ul class="site-nav__menu" id="nav-fuer-wen" aria-label="Für wen ist digibeg gedacht?">
+                <li><a href="#fuer-mich"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Für mich selbst</span></a></li>
+                <li><a href="#senioren"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 11.5a2.5 2.5 0 1 0 0-5"/><path d="M17.5 14.2c2.4.5 4 2.6 4 5.8"/></svg><span>Senioren &amp; Angehörige</span></a></li>
+                <li><a href="#migration"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>Migration &amp; Beratung</span></a></li>
+                <li><a href="#pflege"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Pflege &amp; soziale Dienste</span></a></li>
+                <li><a href="#kommunen"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-5.5h5V21"/></svg><span>Kommunen &amp; soziale Träger</span></a></li>
+              </ul>
+            </li>
+            <li><a href="#dolmetscher">Dolmetscher</a></li>
+            <li><a href="#ressourcen">Ressourcen</a></li>
             <li><a href="#sicherheit">Sicherheit</a></li>
           </ul>
           <div class="site-nav__actions">
@@ -179,15 +189,15 @@
             <ul class="hero__points" aria-label="Das zeichnet digibeg aus">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Einfach verständlich
+                Sprachbarrieren überwinden
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Mehrsprachig
+                Briefe verstehen
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Selbstständig im Alltag
+                Alltag organisieren
               </li>
             </ul>
           </div>
@@ -205,7 +215,7 @@
       </section>
 
       <!-- SELBSTSTÄNDIGKEIT -->
-      <section class="section calm has-photo" id="fuer-wen" aria-labelledby="calm-title">
+      <section class="section calm has-photo" id="selbststaendigkeit" aria-labelledby="calm-title">
         <div class="container calm__inner">
           <h2 class="section__title" id="calm-title">
             <span>Briefe verstehen.</span>
@@ -250,8 +260,8 @@
               <div class="situation__inner">
                 <span class="situation__num" aria-hidden="true">02</span>
                 <div>
-                  <h3 class="situation__q">„Kannst du mir das erklären?“</h3>
-                  <p class="situation__a">Sprechen, schreiben oder fotografieren. digibeg hilft beim Übersetzen und Verstehen.</p>
+                  <h3 class="situation__q">„Kannst du für mich übersetzen?“</h3>
+                  <p class="situation__a">Einfach sprechen: digibeg dolmetscht das Gespräch in beide Richtungen und liest die Übersetzung vor.</p>
                 </div>
               </div>
             </li>
@@ -291,7 +301,7 @@
         <div class="container">
           <div class="section__head section__head--center">
             <p class="eyebrow">So funktioniert es</p>
-            <h2 class="section__title" id="flow-title">Von der Frage zur nächsten Handlung.</h2>
+            <h2 class="section__title" id="flow-title">Verstehen. Nachfragen. Selbst handeln.</h2>
             <p class="section__lead">Ein Beispiel: ein Brief von der Krankenkasse.</p>
           </div>
 
@@ -373,20 +383,38 @@
       </section>
 
       <!-- MEHRSPRACHIGKEIT -->
-      <section class="section lang" id="sprache" aria-labelledby="lang-title">
+      <section class="section lang dolm" id="dolmetscher" aria-labelledby="lang-title">
         <div class="container lang__inner">
           <div class="lang__copy">
-            <p class="eyebrow">Sprache</p>
-            <h2 class="section__title" id="lang-title">Verstehen kennt keine Sprache.</h2>
+            <p class="eyebrow">Dolmetscher</p>
+            <h2 class="section__title" id="lang-title">Ein persönlicher Dolmetscher – in 15 Sprachen.</h2>
             <p class="lang__kern">
-              <span>digibeg übersetzt nicht nur Wörter.</span>
-              <span>Es hilft dabei, Inhalte zu verstehen.</span>
+              <span>Sprechen, übersetzen, vorlesen lassen.</span>
+              <span>In beide Richtungen.</span>
             </p>
-            <p class="lang__note">
-              Die App gibt es in 15 Sprachen. Eine Frage, die überall gleich klingt – und überall eine verständliche Antwort bekommt.
-            </p>
+            <p class="lang__note">Bei der Arbeit, beim Einkaufen, bei Behörden oder im persönlichen Gespräch: digibeg übersetzt Satz für Satz und liest die Übersetzung vor.</p>
+            <ol class="dolm__steps" aria-label="So funktioniert der Dolmetscher">
+              <li><span class="dolm__num" aria-hidden="true">1</span><div><strong>Sprache wählen</strong> Über das Flaggensymbol die gewünschte Zielsprache auswählen.</div></li>
+              <li><span class="dolm__num" aria-hidden="true">2</span><div><strong>Sprechen</strong> Aufs Mikrofon tippen und in der eigenen Sprache sprechen.</div></li>
+              <li><span class="dolm__num" aria-hidden="true">3</span><div><strong>Antwort übersetzen lassen</strong> Zielsprache wechseln – das Gegenüber antwortet in seiner Sprache.</div></li>
+            </ol>
+            <p class="dolm__learn"><strong>Nebenbei Sprache lernen:</strong> Sätze anhören, nachsprechen und nach Bedeutung oder Aussprache fragen.</p>
           </div>
 
+          <div class="dolm__visual">
+            <div class="phone">
+              <div class="phone__screen">
+                <picture>
+                  <source srcset="assets/screens/dolmetscher-chat-587.webp" type="image/webp" />
+                  <img src="assets/screens/dolmetscher-chat-587.jpg" alt="Dolmetscher in der App: Deutsche Sätze wie „Vielen Dank für die Auskunft.“ und „Ich freue mich sehr, dich wiederzusehen.“ werden ins Türkische und Arabische übersetzt, darüber eine Frage auf Polnisch." width="587" height="1280" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container dolm__langs">
+          <p class="lang__note dolm__langs-intro">Die App gibt es in 15 Sprachen. Eine Frage, die überall gleich klingt – und überall eine verständliche Antwort bekommt.</p>
           <div class="lang__stage" aria-label="Dieselbe Frage in den 15 Sprachen der App" role="group">
             <ul class="lang__list">
             <li class="lang__item is-active" lang="de">
@@ -458,7 +486,6 @@
             </li>
               </ul>
             </details>
-          </div>
         </div>
       </section>
 
@@ -598,32 +625,103 @@
       <section class="section org" id="einrichtungen" aria-labelledby="org-title">
         <div class="container">
           <div class="section__head">
-            <p class="eyebrow">Für Begleiter</p>
-            <h2 class="section__title" id="org-title">Digitale Teilhabe gemeinsam ermöglichen.</h2>
-            <p class="section__lead org__lead">digibeg unterstützt Menschen dabei, Informationen zu verstehen, Sprachbarrieren zu überwinden und ihren Alltag selbstständiger zu organisieren.</p>
-            <p class="section__lead org__lead">Das hilft Einrichtungen, Angehörigen und Nutzern gleichermaßen, wenn dieselben Alltagshürden immer wieder Unterstützung erfordern.</p>
+            <p class="eyebrow">Für wen?</p>
+            <h2 class="section__title" id="org-title">Für Hilfesuchende und ihre Helfer.</h2>
+            <p class="section__lead org__lead">Für Menschen, die im Alltag Unterstützung suchen – und für alle, die sie dabei begleiten.</p>
           </div>
 
-          <ul class="fields" aria-label="Anwendungsfelder">
-            <li class="field">
-              <h3 class="field__name">Angehörige &amp; Familie</h3>
-              <p class="field__when">Wenn Familie oder Freunde jemanden im Alltag begleiten und wissen möchten, dass wichtige Dinge erledigt sind.</p>
+          <ul class="who-list" aria-label="Für wen digibeg gedacht ist">
+            <li>
+              <details class="who" id="fuer-mich">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Für mich selbst</span>
+                    <span class="who__teaser">Briefe verstehen, Gespräche übersetzen, den Alltag organisieren.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Wer digibeg für sich selbst nutzt, bekommt Hilfe bei Dokumenten, Fragen, Terminen und Erinnerungen – in der eigenen Sprache. Angehörige oder Begleitpersonen lassen sich auf Wunsch einladen und jederzeit wieder entfernen.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Schnellanleitung für Nutzer (PDF)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Migration &amp; Integration</h3>
-              <p class="field__when">Wenn Sprache und komplexe Informationen den Alltag erschweren.</p>
+            <li>
+              <details class="who" id="senioren">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 11.5a2.5 2.5 0 1 0 0-5"/><path d="M17.5 14.2c2.4.5 4 2.6 4 5.8"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Senioren &amp; Angehörige</span>
+                    <span class="who__teaser">Verständliche Hilfe bei Dokumenten, Terminen und Erinnerungen.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Ältere Menschen erhalten verständliche Unterstützung bei Dokumenten, Fragen, Terminen und Erinnerungen. Angehörige können auf Wunsch als Begleitpersonen einbezogen werden – sie sehen, ob Wichtiges erledigt ist, ohne zu überwachen.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Schnellanleitung für Nutzer (PDF)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Pflege &amp; Betreuung</h3>
-              <p class="field__when">Wenn Menschen bei Terminen, Erinnerungen, Dokumenten und Alltagsorganisation Unterstützung benötigen.</p>
+            <li>
+              <details class="who" id="migration">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Migration &amp; Beratung</span>
+                    <span class="who__teaser">Behördenbriefe und Gespräche in der eigenen Sprache verstehen.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Menschen verstehen Behördenbriefe und digitale Informationen in ihrer gewählten Sprache und können Gespräche mit dem Dolmetscher übersetzen. Beratungsstellen und Betreuungskräfte können Inhalte ebenfalls übersetzen und verständlich erklären.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Schnellanleitung für Nutzer (PDF)</span></a>
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Kurzbeschreibung für Einrichtungen (PDF)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Soziale Träger</h3>
-              <p class="field__when">Wenn digitale Teilhabe Teil der täglichen Begleitung von Menschen ist.</p>
+            <li>
+              <details class="who" id="pflege">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Pflege &amp; soziale Dienste</span>
+                    <span class="who__teaser">Wiederkehrende Erklärungen, Übersetzungen und Organisation werden einfacher.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Wiederkehrende Erklärungs-, Übersetzungs- und Organisationsaufgaben werden einfacher. Persönliche Zeit bleibt für die Situationen, in denen menschliche Begleitung wirklich zählt.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Kurzbeschreibung für Einrichtungen (PDF)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Kommunen &amp; öffentliche Einrichtungen</h3>
-              <p class="field__when">Wenn Informationen verständlich bei allen ankommen sollen – auch über Sprachbarrieren hinweg.</p>
+            <li>
+              <details class="who" id="kommunen">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-5.5h5V21"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Kommunen &amp; soziale Träger</span>
+                    <span class="who__teaser">Digitale Teilhabe über Sprach- und Verständnisbarrieren hinweg.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Einrichtungen ermöglichen digitale Teilhabe über Sprach- und Verständnisbarrieren hinweg – für Klienten, Begleitpersonen und Mitarbeitende. Ein gemeinsamer Praxistest zeigt, wo digibeg im Alltag unterstützt.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Kurzbeschreibung für Einrichtungen (PDF)</span></a>
+                  <a class="who__link" href="#entlastung"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><span>Praxistest besprechen</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
           </ul>
 
@@ -640,14 +738,25 @@
       <section class="section relief" id="entlastung" aria-labelledby="relief-title">
         <div class="container">
           <div class="section__head">
+            <p class="eyebrow">Nutzen für Einrichtungen</p>
             <h2 class="section__title" id="relief-title">Mehr Selbstständigkeit schafft Freiraum.</h2>
           </div>
 
           <p class="relief__statement">Wenn Menschen <strong>Schreiben selbst verstehen</strong>, <strong>Sprachbarrieren leichter überwinden</strong>, <strong>Termine und Erinnerungen organisieren</strong> und <strong>alltägliche Fragen eigenständig klären</strong>, braucht es nicht bei jedem kleinen Schritt persönliche Unterstützung.</p>
           <p class="relief__close">So bleibt mehr Zeit für die Situationen, in denen persönliche Begleitung wirklich zählt.</p>
 
+          <ul class="benefits" aria-label="Nutzen für Einrichtungen">
+            <li class="benefit"><h3 class="benefit__name">Verständigung</h3><p class="benefit__text">Sprachbarrieren bei Gesprächen, Briefen, Informationen und Alltagsfragen leichter überwinden.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Orientierung</h3><p class="benefit__text">Klienten verstehen Inhalte und nächste Schritte selbst.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Entlastung</h3><p class="benefit__text">Wiederkehrende Erklärungs- und Unterstützungsaufgaben werden einfacher.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Zusammenarbeit</h3><p class="benefit__text">Klienten, Angehörige und professionelle Begleiter arbeiten bei Bedarf zusammen.</p></li>
+          </ul>
+
           <div class="contact">
-            <p class="contact__text">Sie möchten herausfinden, wo digibeg Ihre Einrichtung sinnvoll unterstützen kann? Lassen Sie uns gemeinsam einen konkreten Anwendungsfall betrachten.</p>
+            <div class="contact__copy">
+              <p class="eyebrow">Gemeinsam erproben</p>
+              <p class="contact__text">Ein Praxistest mit Ihren Mitarbeitenden und Ihrer Nutzergruppe zeigt am besten, wo digibeg im Alltag unterstützt und entlastet. Die Ergebnisse werten wir gemeinsam aus – sie fließen in die Weiterentwicklung von digibeg ein.</p>
+            </div>
             <div class="contact__action">
               <a class="btn btn--primary btn--large" href="https://meetings-eu1.hubspot.com/rene-gaeng" target="_blank" rel="noopener">Kennenlern-Termin buchen<span class="visually-hidden"> (öffnet die Terminbuchung in einem neuen Tab)</span></a>
             </div>
@@ -718,6 +827,56 @@
         </div>
       </section>
 
+      <!-- RESSOURCEN -->
+      <section class="section resources" id="ressourcen" aria-labelledby="resources-title">
+        <div class="container">
+          <div class="section__head">
+            <p class="eyebrow">Ressourcen</p>
+            <h2 class="section__title" id="resources-title">Material zum Herunterladen.</h2>
+            <p class="section__lead">Zum Weiterleiten, Ausdrucken und Auslegen.</p>
+          </div>
+
+          <ul class="resource-list" aria-label="Downloads">
+            <li class="resource">
+              <a class="resource__thumb" href="downloads/digibeg-schnellanleitung.pdf" data-resource tabindex="-1" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/resources/resource-schnellanleitung-480.webp" type="image/webp" />
+                  <img src="assets/resources/resource-schnellanleitung-480.jpg" alt="Vorschau der ersten Seite der Schnellanleitung" width="480" height="679" loading="lazy" decoding="async" />
+                </picture>
+              </a>
+              <div class="resource__copy">
+                <p class="resource__tag">Für Nutzerinnen und Nutzer</p>
+                <h3 class="resource__title">Schnellanleitung: Dein Alltag. Deine Sprache.</h3>
+                <p class="resource__text">In sechs Schritten starten: Dolmetscher, Termine und Erinnerungen, Dokumente verstehen.</p>
+                <p class="resource__meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>PDF · 1 Seite · Deutsch</span></p>
+              </div>
+              <div class="resource__actions">
+                <a class="btn btn--secondary" href="downloads/digibeg-schnellanleitung.pdf" data-resource download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Herunterladen</span></a>
+                <button class="resource__copy-link" type="button" data-copy-link="downloads/digibeg-schnellanleitung.pdf" data-label-done="Link kopiert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Link kopieren</span></button>
+              </div>
+            </li>
+            <li class="resource">
+              <a class="resource__thumb" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource tabindex="-1" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/resources/resource-kurzbeschreibung-480.webp" type="image/webp" />
+                  <img src="assets/resources/resource-kurzbeschreibung-480.jpg" alt="Vorschau der ersten Seite der Kurzbeschreibung" width="480" height="679" loading="lazy" decoding="async" />
+                </picture>
+              </a>
+              <div class="resource__copy">
+                <p class="resource__tag">Für Einrichtungen und Entscheider</p>
+                <h3 class="resource__title">digibeg auf zwei Seiten</h3>
+                <p class="resource__text">Für wen digibeg gedacht ist, was es leistet und wie ein gemeinsamer Praxistest aussieht.</p>
+                <p class="resource__meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>PDF · 2 Seiten · Deutsch</span></p>
+              </div>
+              <div class="resource__actions">
+                <a class="btn btn--secondary" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Herunterladen</span></a>
+                <button class="resource__copy-link" type="button" data-copy-link="downloads/digibeg-kurzbeschreibung.pdf" data-label-done="Link kopiert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Link kopieren</span></button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <!-- FINALER CTA -->
       <section class="section final" id="ausprobieren" aria-labelledby="final-title">
         <div class="container final__inner">
@@ -757,9 +916,10 @@
           <div class="site-footer__group">
             <p class="site-footer__title" id="footer-produkt">Produkt</p>
             <ul aria-labelledby="footer-produkt">
-              <li><a href="#was-kann-digibeg">Was kann digibeg?</a></li>
-              <li><a href="#fuer-wen">Für Nutzer</a></li>
-              <li><a href="#einrichtungen">Für Begleiter</a></li>
+              <li><a href="#was-kann-digibeg">Die App</a></li>
+              <li><a href="#einrichtungen">Für wen?</a></li>
+              <li><a href="#dolmetscher">Dolmetscher</a></li>
+              <li><a href="#ressourcen">Ressourcen</a></li>
               <li><a href="#sicherheit">Sicherheit</a></li>
             </ul>
           </div>

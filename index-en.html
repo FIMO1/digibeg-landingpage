@@ -132,9 +132,19 @@
 
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
           <ul class="site-nav__list">
-            <li><a href="#was-kann-digibeg">What digibeg does</a></li>
-            <li><a href="#fuer-wen">For users</a></li>
-            <li><a href="#einrichtungen">For companions</a></li>
+            <li><a href="#was-kann-digibeg">The app</a></li>
+            <li class="site-nav__group">
+              <button class="site-nav__trigger" type="button" aria-expanded="false" aria-controls="nav-fuer-wen">Who it’s for<svg class="site-nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+              <ul class="site-nav__menu" id="nav-fuer-wen" aria-label="Who digibeg is for">
+                <li><a href="#fuer-mich"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>For myself</span></a></li>
+                <li><a href="#senioren"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 11.5a2.5 2.5 0 1 0 0-5"/><path d="M17.5 14.2c2.4.5 4 2.6 4 5.8"/></svg><span>Seniors &amp; relatives</span></a></li>
+                <li><a href="#migration"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span>Migration &amp; advice services</span></a></li>
+                <li><a href="#pflege"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span>Care &amp; social services</span></a></li>
+                <li><a href="#kommunen"><svg class="site-nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-5.5h5V21"/></svg><span>Municipalities &amp; social organizations</span></a></li>
+              </ul>
+            </li>
+            <li><a href="#dolmetscher">Interpreter</a></li>
+            <li><a href="#ressourcen">Resources</a></li>
             <li><a href="#sicherheit">Security</a></li>
           </ul>
           <div class="site-nav__actions">
@@ -179,15 +189,15 @@
             <ul class="hero__points" aria-label="What sets digibeg apart">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Easy to understand
+                Overcome language barriers
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Multilingual
+                Understand letters
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-                Independent in everyday life
+                Organize everyday life
               </li>
             </ul>
           </div>
@@ -205,7 +215,7 @@
       </section>
 
       <!-- SELBSTSTÄNDIGKEIT -->
-      <section class="section calm has-photo" id="fuer-wen" aria-labelledby="calm-title">
+      <section class="section calm has-photo" id="selbststaendigkeit" aria-labelledby="calm-title">
         <div class="container calm__inner">
           <h2 class="section__title" id="calm-title">
             <span>Understand letters.</span>
@@ -250,8 +260,8 @@
               <div class="situation__inner">
                 <span class="situation__num" aria-hidden="true">02</span>
                 <div>
-                  <h3 class="situation__q">“Can you explain this to me?”</h3>
-                  <p class="situation__a">Speak, type or take a photo. digibeg helps with translating and understanding.</p>
+                  <h3 class="situation__q">“Can you translate for me?”</h3>
+                  <p class="situation__a">Just speak: digibeg interprets the conversation in both directions and reads the translation aloud.</p>
                 </div>
               </div>
             </li>
@@ -291,7 +301,7 @@
         <div class="container">
           <div class="section__head section__head--center">
             <p class="eyebrow">How it works</p>
-            <h2 class="section__title" id="flow-title">From question to next step.</h2>
+            <h2 class="section__title" id="flow-title">Understand. Ask. Take action.</h2>
             <p class="section__lead">An example: a letter from the health insurer.</p>
           </div>
 
@@ -373,20 +383,38 @@
       </section>
 
       <!-- MEHRSPRACHIGKEIT -->
-      <section class="section lang" id="sprache" aria-labelledby="lang-title">
+      <section class="section lang dolm" id="dolmetscher" aria-labelledby="lang-title">
         <div class="container lang__inner">
           <div class="lang__copy">
-            <p class="eyebrow">Language</p>
-            <h2 class="section__title" id="lang-title">Understanding knows no language.</h2>
+            <p class="eyebrow">Interpreter</p>
+            <h2 class="section__title" id="lang-title">A personal interpreter – in 15 languages.</h2>
             <p class="lang__kern">
-              <span>digibeg does not just translate words.</span>
-              <span>It helps people understand what things mean.</span>
+              <span>Speak, translate, listen.</span>
+              <span>In both directions.</span>
             </p>
-            <p class="lang__note">
-              The app is available in 15 languages. One question that sounds the same everywhere – and gets an understandable answer everywhere.
-            </p>
+            <p class="lang__note">At work, while shopping, at public offices or in personal conversations: digibeg translates sentence by sentence and reads the translation aloud.</p>
+            <ol class="dolm__steps" aria-label="How the interpreter works">
+              <li><span class="dolm__num" aria-hidden="true">1</span><div><strong>Choose a language</strong> Select the target language using the flag icon.</div></li>
+              <li><span class="dolm__num" aria-hidden="true">2</span><div><strong>Speak</strong> Tap the microphone and speak in your own language.</div></li>
+              <li><span class="dolm__num" aria-hidden="true">3</span><div><strong>Let the reply be translated</strong> Switch the target language – the other person replies in their language.</div></li>
+            </ol>
+            <p class="dolm__learn"><strong>Learn a language along the way:</strong> listen to sentences, repeat them and ask about meaning or pronunciation.</p>
           </div>
 
+          <div class="dolm__visual">
+            <div class="phone">
+              <div class="phone__screen">
+                <picture>
+                  <source srcset="assets/screens/dolmetscher-chat-587.webp" type="image/webp" />
+                  <img src="assets/screens/dolmetscher-chat-587.jpg" alt="Interpreter in the app: German sentences such as “Vielen Dank für die Auskunft.” and “Ich freue mich sehr, dich wiederzusehen.” are translated into Turkish and Arabic, above them a question in Polish." width="587" height="1280" loading="lazy" decoding="async" />
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container dolm__langs">
+          <p class="lang__note dolm__langs-intro">The app is available in 15 languages. One question that sounds the same everywhere – and gets an understandable answer everywhere.</p>
           <div class="lang__stage" aria-label="The same question in the 15 languages of the app" role="group">
             <ul class="lang__list">
             <li class="lang__item is-active" lang="en">
@@ -458,7 +486,6 @@
             </li>
               </ul>
             </details>
-          </div>
         </div>
       </section>
 
@@ -598,32 +625,103 @@
       <section class="section org" id="einrichtungen" aria-labelledby="org-title">
         <div class="container">
           <div class="section__head">
-            <p class="eyebrow">For companions</p>
-            <h2 class="section__title" id="org-title">Enabling digital participation together.</h2>
-            <p class="section__lead org__lead">digibeg helps people understand information, overcome language barriers and manage their everyday life more independently.</p>
-            <p class="section__lead org__lead">This helps organizations, relatives and users alike when the same everyday hurdles keep requiring support.</p>
+            <p class="eyebrow">Who it’s for</p>
+            <h2 class="section__title" id="org-title">For people seeking help – and those who help them.</h2>
+            <p class="section__lead org__lead">For people who need support in everyday life – and for everyone who accompanies them.</p>
           </div>
 
-          <ul class="fields" aria-label="Areas of application">
-            <li class="field">
-              <h3 class="field__name">Relatives &amp; family</h3>
-              <p class="field__when">When family or friends support someone in everyday life and want to know that important things are taken care of.</p>
+          <ul class="who-list" aria-label="Who digibeg is for">
+            <li>
+              <details class="who" id="fuer-mich">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">For myself</span>
+                    <span class="who__teaser">Understand letters, translate conversations, organize everyday life.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Anyone using digibeg for themselves gets help with documents, questions, appointments and reminders – in their own language. Relatives or companions can be invited if desired and removed at any time.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Quick guide for users (PDF, German)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Migration &amp; integration</h3>
-              <p class="field__when">When language and complex information make everyday life harder.</p>
+            <li>
+              <details class="who" id="senioren">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 11.5a2.5 2.5 0 1 0 0-5"/><path d="M17.5 14.2c2.4.5 4 2.6 4 5.8"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Seniors &amp; relatives</span>
+                    <span class="who__teaser">Clear help with documents, appointments and reminders.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Older people get understandable support with documents, questions, appointments and reminders. Relatives can be involved as companions if desired – they see whether important things are done, without monitoring.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Quick guide for users (PDF, German)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Care &amp; support</h3>
-              <p class="field__when">When people need support with appointments, reminders, documents and organizing everyday life.</p>
+            <li>
+              <details class="who" id="migration">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Migration &amp; advice services</span>
+                    <span class="who__teaser">Understand official letters and conversations in your own language.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>People understand official letters and digital information in the language they choose and can translate conversations with the interpreter. Advice centers and support staff can also translate content and explain it clearly.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-schnellanleitung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Quick guide for users (PDF, German)</span></a>
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Short description for organizations (PDF, German)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Social service providers</h3>
-              <p class="field__when">When digital participation is part of the daily work of supporting people.</p>
+            <li>
+              <details class="who" id="pflege">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Care &amp; social services</span>
+                    <span class="who__teaser">Recurring explanations, translations and organization become easier.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Recurring explaining, translating and organizing tasks become easier. Personal time is kept for the situations where human support really matters.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Short description for organizations (PDF, German)</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
-            <li class="field">
-              <h3 class="field__name">Municipalities &amp; public institutions</h3>
-              <p class="field__when">When information needs to reach everyone clearly – even across language barriers.</p>
+            <li>
+              <details class="who" id="kommunen">
+                <summary class="who__summary">
+                  <span class="who__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9.5 21v-5.5h5V21"/></svg></span>
+                  <span class="who__head">
+                    <span class="who__name">Municipalities &amp; social organizations</span>
+                    <span class="who__teaser">Digital participation across language and comprehension barriers.</span>
+                  </span>
+                  <svg class="who__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </summary>
+                <div class="who__body">
+                  <p>Organizations enable digital participation across language and comprehension barriers – for clients, companions and staff. A joint pilot shows where digibeg helps in everyday life.</p>
+                  <div class="who__links">
+                  <a class="who__link" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Short description for organizations (PDF, German)</span></a>
+                  <a class="who__link" href="#entlastung"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><span>Discuss a pilot</span></a>
+                  </div>
+                </div>
+              </details>
             </li>
           </ul>
 
@@ -640,14 +738,25 @@
       <section class="section relief" id="entlastung" aria-labelledby="relief-title">
         <div class="container">
           <div class="section__head">
+            <p class="eyebrow">Benefits for organizations</p>
             <h2 class="section__title" id="relief-title">More independence creates room for what matters.</h2>
           </div>
 
           <p class="relief__statement">When people can <strong>understand written information themselves</strong>, <strong>overcome language barriers more easily</strong>, <strong>organize appointments and reminders</strong> and <strong>handle everyday questions independently</strong>, personal support isn’t needed for every small step.</p>
           <p class="relief__close">This leaves more time for the situations where personal support really matters.</p>
 
+          <ul class="benefits" aria-label="Benefits for organizations">
+            <li class="benefit"><h3 class="benefit__name">Communication</h3><p class="benefit__text">Overcome language barriers in conversations, letters, information and everyday questions more easily.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Orientation</h3><p class="benefit__text">Clients understand content and next steps themselves.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Relief</h3><p class="benefit__text">Recurring explaining and support tasks become easier.</p></li>
+            <li class="benefit"><h3 class="benefit__name">Collaboration</h3><p class="benefit__text">Clients, relatives and professional companions work together when needed.</p></li>
+          </ul>
+
           <div class="contact">
-            <p class="contact__text">Would you like to explore where digibeg could meaningfully support your organization? Let’s look at a specific use case together.</p>
+            <div class="contact__copy">
+              <p class="eyebrow">Pilot together</p>
+              <p class="contact__text">A pilot with your staff and your user group is the best way to see where digibeg helps and relieves in everyday life. We evaluate the results together – and they feed into the further development of digibeg.</p>
+            </div>
             <div class="contact__action">
               <a class="btn btn--primary btn--large" href="https://meetings-eu1.hubspot.com/rene-gaeng" target="_blank" rel="noopener">Book an intro call<span class="visually-hidden"> (opens the booking page in a new tab)</span></a>
             </div>
@@ -718,6 +827,56 @@
         </div>
       </section>
 
+      <!-- RESSOURCEN -->
+      <section class="section resources" id="ressourcen" aria-labelledby="resources-title">
+        <div class="container">
+          <div class="section__head">
+            <p class="eyebrow">Resources</p>
+            <h2 class="section__title" id="resources-title">Material to download.</h2>
+            <p class="section__lead">To forward, print and display.</p>
+          </div>
+
+          <ul class="resource-list" aria-label="Downloads">
+            <li class="resource">
+              <a class="resource__thumb" href="downloads/digibeg-schnellanleitung.pdf" data-resource tabindex="-1" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/resources/resource-schnellanleitung-480.webp" type="image/webp" />
+                  <img src="assets/resources/resource-schnellanleitung-480.jpg" alt="Preview of the first page of the quick guide" width="480" height="679" loading="lazy" decoding="async" />
+                </picture>
+              </a>
+              <div class="resource__copy">
+                <p class="resource__tag">For users</p>
+                <h3 class="resource__title">Quick guide: Your everyday life. Your language.</h3>
+                <p class="resource__text">Get started in six steps: interpreter, appointments and reminders, understanding documents.</p>
+                <p class="resource__meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>PDF · 1 page · German</span></p>
+              </div>
+              <div class="resource__actions">
+                <a class="btn btn--secondary" href="downloads/digibeg-schnellanleitung.pdf" data-resource download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Download</span></a>
+                <button class="resource__copy-link" type="button" data-copy-link="downloads/digibeg-schnellanleitung.pdf" data-label-done="Link copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Copy link</span></button>
+              </div>
+            </li>
+            <li class="resource">
+              <a class="resource__thumb" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource tabindex="-1" aria-hidden="true">
+                <picture>
+                  <source srcset="assets/resources/resource-kurzbeschreibung-480.webp" type="image/webp" />
+                  <img src="assets/resources/resource-kurzbeschreibung-480.jpg" alt="Preview of the first page of the short description" width="480" height="679" loading="lazy" decoding="async" />
+                </picture>
+              </a>
+              <div class="resource__copy">
+                <p class="resource__tag">For organizations and decision-makers</p>
+                <h3 class="resource__title">digibeg on two pages</h3>
+                <p class="resource__text">Who digibeg is for, what it does and what a joint pilot looks like.</p>
+                <p class="resource__meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg><span>PDF · 2 pages · German</span></p>
+              </div>
+              <div class="resource__actions">
+                <a class="btn btn--secondary" href="downloads/digibeg-kurzbeschreibung.pdf" data-resource download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg><span>Download</span></a>
+                <button class="resource__copy-link" type="button" data-copy-link="downloads/digibeg-kurzbeschreibung.pdf" data-label-done="Link copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg><span>Copy link</span></button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <!-- FINALER CTA -->
       <section class="section final" id="ausprobieren" aria-labelledby="final-title">
         <div class="container final__inner">
@@ -757,9 +916,10 @@
           <div class="site-footer__group">
             <p class="site-footer__title" id="footer-produkt">Product</p>
             <ul aria-labelledby="footer-produkt">
-              <li><a href="#was-kann-digibeg">What digibeg does</a></li>
-              <li><a href="#fuer-wen">For users</a></li>
-              <li><a href="#einrichtungen">For companions</a></li>
+              <li><a href="#was-kann-digibeg">The app</a></li>
+              <li><a href="#einrichtungen">Who it’s for</a></li>
+              <li><a href="#dolmetscher">Interpreter</a></li>
+              <li><a href="#ressourcen">Resources</a></li>
               <li><a href="#sicherheit">Security</a></li>
             </ul>
           </div>
