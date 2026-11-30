@@ -2346,6 +2346,18 @@ html[lang="en"] .hero__title {
   display: none !important;
 }
 
+/* ---------- 14.1 Header: Navigation mittig zwischen Logo und Aktionen ---------- */
+
+@media (min-width: 1240px) {
+  .site-nav {
+    flex: 1;
+  }
+
+  .site-nav__list {
+    margin-inline: auto;
+  }
+}
+
 /* ---------- 14.2 Dolmetscher ---------- */
 
 /* Schritte und Lern-Hinweis freistehend im Stil der Grundsätze */
