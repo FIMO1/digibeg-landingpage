@@ -1123,10 +1123,6 @@ html[lang="en"] .hero__title {
   text-wrap: balance;
 }
 
-.calm__hl {
-  color: var(--accent-display);
-}
-
 /* Schluss des Untertitels nicht auseinanderreissen */
 .calm__subtitle span {
   white-space: nowrap;
