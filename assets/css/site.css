@@ -2463,53 +2463,33 @@ html[lang="en"] .hero__title {
 
 /* ---------- 14.2 Dolmetscher ---------- */
 
+/* Schritte und Lern-Hinweis freistehend im Stil der Grundsätze */
 .dolm__steps {
   display: grid;
-  gap: 0.9rem;
-  margin-top: 1.75rem;
+  gap: 1.75rem;
+  margin-top: 2.25rem;
 }
 
-.dolm__steps li {
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  gap: 0.9rem;
-  align-items: start;
-  font-size: 1.0625rem;
-  line-height: 1.5;
-  color: rgba(232, 236, 243, 0.8);
-}
-
-.dolm__steps strong {
-  display: block;
+.dolm__steps li,
+.dolm__learn {
+  font-size: 1.1875rem;
+  line-height: 1.55;
   color: var(--panel-text);
-  font-weight: 650;
 }
 
-.dolm__num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 0.6rem;
-  background: var(--accent);
-  color: var(--navy-900);
-  font-size: 0.9375rem;
+.dolm__steps strong,
+.dolm__learn strong {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-size: 1.0625rem;
   font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-500);
 }
 
 .dolm__learn {
   margin-top: 1.75rem;
-  padding-left: 1rem;
-  border-left: 3px solid var(--accent);
-  font-size: 1rem;
-  line-height: 1.55;
-  color: rgba(232, 236, 243, 0.78);
-}
-
-.dolm__learn strong {
-  color: var(--panel-text);
-  font-weight: 650;
 }
 
 .dolm__visual {
