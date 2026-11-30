@@ -2341,6 +2341,11 @@ html[lang="en"] .hero__title {
    Zielgruppen zum Ausklappen, Nutzen, Ressourcen
    ============================================================ */
 
+/* Ausgeblendete Elemente (z. B. Downloads, solange die PDFs fehlen) sicher verstecken */
+[hidden] {
+  display: none !important;
+}
+
 /* ---------- 14.1 Navigation: Ausklappmenue "Für wen?" ---------- */
 
 .site-nav__group {
