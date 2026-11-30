@@ -342,87 +342,6 @@
 
 
 
-  /* ---------- Navigation: Ausklappmenue "Für wen?" ---------- */
-
-  function initNavMenus() {
-    var triggers = document.querySelectorAll('.site-nav__trigger');
-    if (!triggers.length) {
-      return;
-    }
-
-    function closeAll(except) {
-      for (var i = 0; i < triggers.length; i++) {
-        if (triggers[i] !== except) {
-          triggers[i].setAttribute('aria-expanded', 'false');
-        }
-      }
-    }
-
-    for (var i = 0; i < triggers.length; i++) {
-      triggers[i].addEventListener('click', function (event) {
-        var btn = event.currentTarget;
-        var open = btn.getAttribute('aria-expanded') === 'true';
-        closeAll(btn);
-        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
-      });
-    }
-
-    /* Klick ausserhalb oder auf einen Menuepunkt schliesst das Menue */
-    document.addEventListener('click', function (event) {
-      var inGroup = event.target.closest ? event.target.closest('.site-nav__group') : null;
-      var onLink = event.target.closest ? event.target.closest('.site-nav__menu a') : null;
-      if (!inGroup || onLink) {
-        closeAll(null);
-      }
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key !== 'Escape') {
-        return;
-      }
-      var openTrigger = document.querySelector('.site-nav__trigger[aria-expanded="true"]');
-      if (openTrigger) {
-        openTrigger.setAttribute('aria-expanded', 'false');
-        openTrigger.focus();
-      }
-    });
-  }
-
-  /* ---------- Für wen? Zielgruppe aus dem Anker oeffnen ---------- */
-
-  function initWhoGroups() {
-    var groups = document.querySelectorAll('details.who');
-    if (!groups.length) {
-      return;
-    }
-
-    function openFromHash() {
-      var id = window.location.hash ? window.location.hash.slice(1) : '';
-      if (!id) {
-        return;
-      }
-      var target = document.getElementById(id);
-      if (target && target.matches && target.matches('details.who')) {
-        target.open = true;
-      }
-    }
-
-    /* Auch ein erneuter Klick auf denselben Anker soll die Gruppe oeffnen */
-    document.addEventListener('click', function (event) {
-      var link = event.target.closest ? event.target.closest('a[href^="#"]') : null;
-      if (!link) {
-        return;
-      }
-      var target = document.getElementById(link.getAttribute('href').slice(1));
-      if (target && target.matches && target.matches('details.who')) {
-        target.open = true;
-      }
-    });
-
-    window.addEventListener('hashchange', openFromHash);
-    openFromHash();
-  }
-
   /* ---------- Ressourcen: Link kopieren ---------- */
 
   function initCopyLinks() {
@@ -464,7 +383,5 @@
   initHeader();
   initFlow();
   initLanguages();
-  initNavMenus();
-  initWhoGroups();
   initCopyLinks();
 })();
