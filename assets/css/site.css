@@ -2495,6 +2495,22 @@ html[lang="en"] .hero__title {
   }
 }
 
+/* E-Mail-Link direkt im Fliesstext, ohne eigene Zeile */
+.who__link--inline {
+  display: inline;
+  min-height: 0;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.who__link--inline svg {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.3rem;
+  vertical-align: -0.12em;
+}
+
 /* ---------- 14.4 Nutzen für Einrichtungen: freistehend wie die Grundsätze ---------- */
 
 .benefits {
