@@ -2660,3 +2660,57 @@ html[lang="en"] .hero__title {
     align-items: stretch;
   }
 }
+
+/* ---------- 14.6 Downloads-Seite ---------- */
+
+.site-nav__list a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 650;
+}
+
+.downloads {
+  padding-block: clamp(3rem, 7vw, 5.5rem) clamp(4rem, 8vw, 6.5rem);
+}
+
+.dl-group {
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
+}
+
+.dl-group__title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+.dl-group__title svg {
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.dl-group__intro {
+  margin: 0.75rem 0 1.5rem;
+  max-width: 40rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+.downloads .resource {
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
+}
+
+.downloads .resource:target {
+  border-color: var(--accent);
+}
+
+.downloads__close {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
