@@ -2511,6 +2511,20 @@ html[lang="en"] .hero__title {
   vertical-align: -0.12em;
 }
 
+/* Bei "Partner werden" steht der E-Mail-Link in eigener Zeile unter dem Text */
+.who__text .who__link--inline {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: max-content;
+  margin-top: 0.75rem;
+}
+
+.who__text .who__link--inline svg {
+  margin-right: 0;
+  vertical-align: 0;
+}
+
 /* ---------- 14.4 Nutzen für Einrichtungen: freistehend wie die Grundsätze ---------- */
 
 .benefits {
