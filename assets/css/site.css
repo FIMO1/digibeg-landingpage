@@ -2729,14 +2729,16 @@ html[lang="en"] .hero__title {
   line-height: 1.55;
 }
 
-/* ---------- 14.7 Sicherheit: vier Fakten mit Icons unter den Grundsätzen ---------- */
+/* ---------- 14.7 Sicherheit: vier Fakten als dunkler Block unter den Grundsätzen ---------- */
 
 .trust-facts {
   display: grid;
   gap: 1.25rem 2rem;
-  margin-top: clamp(2.5rem, 5vw, 3.5rem);
-  padding-top: clamp(2rem, 4vw, 2.5rem);
-  border-top: 1px solid var(--border);
+  margin-top: clamp(2.5rem, 5vw, 3rem);
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--panel-text);
 }
 
 .trust-fact {
@@ -2752,11 +2754,32 @@ html[lang="en"] .hero__title {
   flex: none;
   width: 1.75rem;
   height: 1.75rem;
-  color: var(--accent-ink);
+  color: var(--orange-500);
 }
 
 @media (min-width: 640px) {
   .trust-facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Rechte Spalte oben mit dem Titel, unten mit dem Button bündig */
+@media (min-width: 900px) {
+  .trust__grid {
+    align-items: stretch;
+  }
+
+  .trust__anchor {
+    align-content: space-between;
+  }
+
+  .trust__body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .trust__body .trust-facts {
+    margin-top: 2.5rem;
   }
 }
