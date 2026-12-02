@@ -2729,16 +2729,13 @@ html[lang="en"] .hero__title {
   line-height: 1.55;
 }
 
-/* ---------- 14.7 Sicherheit: vier Fakten als dunkler Block unter den Grundsätzen ---------- */
+/* ---------- 14.7 Sicherheit: vier Fakten freistehend unter den Grundsätzen ---------- */
 
 .trust-facts {
   display: grid;
   gap: 1.25rem 2rem;
   margin-top: clamp(2.5rem, 5vw, 3rem);
-  padding: 1.5rem 1.75rem;
-  border-radius: var(--radius);
-  background: var(--panel);
-  color: var(--panel-text);
+  color: var(--text);
 }
 
 .trust-fact {
