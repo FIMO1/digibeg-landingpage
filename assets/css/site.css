@@ -2810,3 +2810,35 @@ html[lang="en"] .hero__title {
     justify-self: end;
   }
 }
+
+/* ---------- 14.9 Abschluss: dezenter Direktlink zur Web-App unter den Store-Badges ---------- */
+
+.final__web {
+  margin-top: 0.25rem;
+}
+
+.final__web a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+}
+
+.final__web a:hover {
+  color: var(--text);
+}
+
+.final__web a:hover span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.final__web svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--accent-ink);
+}
