@@ -843,6 +843,7 @@ html[lang="en"] .hero__title {
 
   .situation__inner {
     grid-template-columns: 4rem minmax(0, 1fr);
+    max-width: 64rem; /* Titel bleiben auf einer Zeile */
   }
 }
 
