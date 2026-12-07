@@ -382,7 +382,7 @@
             <ol class="dolm__steps" aria-label="How live translation works">
               <li><div><strong>Choose a language</strong> Select the target language using the flag icon.</div></li>
               <li><div><strong>Speak</strong> Tap the microphone and speak in your own language.</div></li>
-              <li><div><strong>Let the reply be translated</strong> Switch the target language – the other person replies in their language.</div></li>
+              <li data-dolm-shot="2"><div><strong>Let the reply be translated</strong> Switch the target language – the other person replies in their language.</div></li>
             </ol>
             <p class="dolm__learn"><strong>No switching needed</strong> The assistant automatically recognizes whether someone is talking to it or wants a translation.</p>
           </div>
@@ -390,9 +390,13 @@
           <div class="dolm__visual">
             <div class="phone">
               <div class="phone__screen">
-                <picture>
+                <picture class="dolm__shot is-active">
                   <source srcset="assets/screens/dolmetscher-chat-587.webp" type="image/webp" />
                   <img src="assets/screens/dolmetscher-chat-587.jpg" alt="Live translation in the app: German sentences such as “Vielen Dank für die Auskunft.” and “Ich freue mich sehr, dich wiederzusehen.” are translated into Turkish and Arabic, above them a question in Polish." width="587" height="1280" loading="lazy" decoding="async" />
+                </picture>
+                <picture class="dolm__shot">
+                  <source srcset="assets/screens/dolmetscher-antwort-580.webp" type="image/webp" />
+                  <img src="assets/screens/dolmetscher-antwort-580.jpg" alt="Live translation in the app: the German sentence “Dann müssen wir aber zwei bestellen, weil wir sind sieben Leute.” is translated into Italian, with “Antwort auf Italienisch” (reply in Italian) selected below." width="580" height="1280" loading="lazy" decoding="async" />
                 </picture>
               </div>
             </div>

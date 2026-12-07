@@ -192,6 +192,49 @@
     activate(0);
   }
 
+  /* ---------- Live-Übersetzung: zweiter Screenshot beim Weiterscrollen ---------- */
+
+  function initDolmShots() {
+    var visual = document.querySelector('.dolm__visual');
+    if (!visual) {
+      return;
+    }
+    var shots = visual.querySelectorAll('.dolm__shot');
+    var step = document.querySelector('[data-dolm-shot]');
+    if (shots.length < 2) {
+      return;
+    }
+    var wide = window.matchMedia('(min-width: 1000px)');
+    var ticking = false;
+
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight;
+      var second;
+      if (wide.matches && step) {
+        /* Desktop: Bild steht neben dem Text, Wechsel bei „Antwort übersetzen lassen“ */
+        second = step.getBoundingClientRect().top < vh * 0.7;
+      } else {
+        /* Mobil: Bild steht unter dem Text, Wechsel nach etwas Weiterscrollen */
+        var r = visual.getBoundingClientRect();
+        second = r.top + r.height / 2 < vh * 0.42;
+      }
+      shots[0].classList.toggle('is-active', !second);
+      shots[1].classList.toggle('is-active', second);
+    }
+
+    function request() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    }
+
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+    update();
+  }
+
   /* ---------- Sprache: ruhiger Wechsel der Hervorhebung ---------- */
 
   function initLanguages() {
@@ -382,6 +425,7 @@
   initNav();
   initHeader();
   initFlow();
+  initDolmShots();
   initLanguages();
   initCopyLinks();
 })();

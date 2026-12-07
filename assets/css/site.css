@@ -2399,6 +2399,19 @@ html[lang="en"] .hero__title {
   width: min(17rem, 72vw);
 }
 
+/* Zwei Screenshots: der zweite blendet beim Weiterscrollen ein (wie im Ablauf) */
+.dolm__shot {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.dolm__shot.is-active,
+html:not(.js) .dolm__shot:first-child {
+  opacity: 1;
+}
+
 .dolm__langs {
   margin-top: clamp(3rem, 7vw, 5rem);
   padding-top: clamp(2.5rem, 5vw, 3.5rem);
