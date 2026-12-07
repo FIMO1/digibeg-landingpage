@@ -2437,6 +2437,27 @@ html:not(.js) .dolm__shot:first-child {
   .dolm__langs .lang__list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  /* Wie im Ablauf: Das Gerät bleibt stehen, während der Text weiterläuft;
+     erst nach dem Bildwechsel scrollt der Bildschirm weiter */
+  .dolm .lang__inner {
+    align-items: start;
+  }
+
+  .dolm .lang__copy {
+    padding-bottom: 30vh;
+  }
+
+  .dolm__visual {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+    height: calc(100vh - var(--header-h) - 3rem);
+    align-content: center;
+  }
+
+  .dolm__visual .phone {
+    width: min(17rem, calc((100vh - var(--header-h) - 5rem) / 2.3));
+  }
 }
 
 /* ---------- 14.3 Für wen? Zielgruppen freistehend im Stil der Grundsätze ---------- */

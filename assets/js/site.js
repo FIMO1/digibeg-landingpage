@@ -211,9 +211,13 @@
       ticking = false;
       var vh = window.innerHeight;
       var second;
-      if (wide.matches && step) {
-        /* Desktop: Bild steht neben dem Text, Wechsel bei „Antwort übersetzen lassen“ */
-        second = step.getBoundingClientRect().top < vh * 0.7;
+      if (wide.matches) {
+        /* Desktop: Das Gerät steht (sticky) still; gewechselt wird in der Mitte
+           dieser Standphase, danach scrollt alles gemeinsam weiter */
+        var row = visual.parentNode.getBoundingClientRect();
+        var stickyTop = parseFloat(getComputedStyle(visual).top) || 0;
+        var travel = row.height - visual.offsetHeight;
+        second = travel > 0 ? stickyTop - row.top > travel * 0.5 : (step && step.getBoundingClientRect().top < vh * 0.7);
       } else {
         /* Mobil: Bild steht unter dem Text, Wechsel nach etwas Weiterscrollen */
         var r = visual.getBoundingClientRect();
