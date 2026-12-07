@@ -2764,6 +2764,18 @@ html:not(.js) .dolm__shot:first-child {
   line-height: 1.55;
 }
 
+/* E-Mail-Link rechts, bündig mit den Aktionen der Karten */
+@media (min-width: 760px) {
+  .downloads__close {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
+    padding-inline: 1.75rem;
+  }
+}
+
 /* ---------- 14.7 Sicherheit: vier Fakten freistehend unter den Grundsätzen ---------- */
 
 .trust-facts {
