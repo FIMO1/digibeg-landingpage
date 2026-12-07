@@ -2876,3 +2876,39 @@ html:not(.js) .dolm__shot:first-child {
   height: 1.2rem;
   color: var(--accent-ink);
 }
+
+/* ---------- 14.10 Was digibeg besonders macht (Navy-Fläche) ---------- */
+
+.special__list {
+  display: grid;
+  gap: 2.25rem 3rem;
+}
+
+.special .special__name {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange-500);
+}
+
+.special__text {
+  margin-top: 0.75rem;
+  max-width: 34rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  color: var(--panel-text);
+}
+
+@media (min-width: 700px) {
+  .special__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .special__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
