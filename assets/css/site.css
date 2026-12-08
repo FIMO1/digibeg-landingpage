@@ -2966,3 +2966,50 @@ html:not(.js) .dolm__shot:first-child {
   text-transform: uppercase;
   color: var(--orange-500);
 }
+
+/* ---------- 14.11 Angehörige: zweiter Screenshot wie bei der Live-Übersetzung ---------- */
+
+.phone__screen .care__shot {
+  position: absolute;
+  inset: 0;
+}
+
+.care__shot {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.care__shot.is-active,
+html:not(.js) .care__shot:first-child {
+  opacity: 1;
+}
+
+.care__captions {
+  display: grid;
+  justify-items: center;
+}
+
+.care__captions .care__caption {
+  grid-area: 1 / 1;
+}
+
+@media (min-width: 900px) {
+  .care__inner {
+    align-items: start;
+  }
+
+  .care__copy {
+    padding-bottom: 60vh;
+  }
+
+  .care__visual {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+    height: calc(100vh - var(--header-h) - 3rem);
+    align-content: center;
+  }
+
+  .care__visual .phone {
+    width: min(16.5rem, calc((100vh - var(--header-h) - 10rem) / 2.3));
+  }
+}

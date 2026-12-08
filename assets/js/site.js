@@ -192,19 +192,32 @@
     activate(0);
   }
 
-  /* ---------- Live-Übersetzung: zweiter Screenshot beim Weiterscrollen ---------- */
+  /* ---------- Zwei Screenshots: der zweite blendet beim Weiterscrollen ein ----------
+     Live-Übersetzung und Angehörige. Desktop: Das Gerät steht (sticky) still,
+     gewechselt wird in der Mitte dieser Standphase, danach scrollt alles weiter.
+     Mobil: Das Bild steht unter dem Text, Wechsel nach etwas Weiterscrollen. */
 
-  function initDolmShots() {
-    var visual = document.querySelector('.dolm__visual');
+  function initShotSwap(visual, minWidth) {
     if (!visual) {
       return;
     }
-    var shots = visual.querySelectorAll('.dolm__shot');
-    var step = document.querySelector('[data-dolm-shot]');
-    if (shots.length < 2) {
+    var sets = [];
+    var parents = visual.querySelectorAll('.phone__screen, .care__captions');
+    for (var p = 0; p < parents.length; p++) {
+      var items = [];
+      for (var c = 0; c < parents[p].children.length; c++) {
+        if (/__shot/.test(parents[p].children[c].className)) {
+          items.push(parents[p].children[c]);
+        }
+      }
+      if (items.length > 1) {
+        sets.push(items);
+      }
+    }
+    if (!sets.length) {
       return;
     }
-    var wide = window.matchMedia('(min-width: 1000px)');
+    var wide = window.matchMedia('(min-width: ' + minWidth + 'px)');
     var ticking = false;
 
     function update() {
@@ -212,19 +225,18 @@
       var vh = window.innerHeight;
       var second;
       if (wide.matches) {
-        /* Desktop: Das Gerät steht (sticky) still; gewechselt wird in der Mitte
-           dieser Standphase, danach scrollt alles gemeinsam weiter */
         var row = visual.parentNode.getBoundingClientRect();
         var stickyTop = parseFloat(getComputedStyle(visual).top) || 0;
         var travel = row.height - visual.offsetHeight;
-        second = travel > 0 ? stickyTop - row.top > travel * 0.5 : (step && step.getBoundingClientRect().top < vh * 0.7);
+        second = travel > 0 ? stickyTop - row.top > travel * 0.5 : row.top < vh * 0.1;
       } else {
-        /* Mobil: Bild steht unter dem Text, Wechsel nach etwas Weiterscrollen */
-        var r = visual.getBoundingClientRect();
+        var r = visual.querySelector('.phone').getBoundingClientRect();
         second = r.top + r.height / 2 < vh * 0.42;
       }
-      shots[0].classList.toggle('is-active', !second);
-      shots[1].classList.toggle('is-active', second);
+      for (var i = 0; i < sets.length; i++) {
+        sets[i][0].classList.toggle('is-active', !second);
+        sets[i][1].classList.toggle('is-active', second);
+      }
     }
 
     function request() {
@@ -237,6 +249,11 @@
     window.addEventListener('scroll', request, { passive: true });
     window.addEventListener('resize', request);
     update();
+  }
+
+  function initShotSwaps() {
+    initShotSwap(document.querySelector('.dolm__visual'), 1000);
+    initShotSwap(document.querySelector('.care__visual'), 900);
   }
 
   /* ---------- Sprache: ruhiger Wechsel der Hervorhebung ---------- */
@@ -429,7 +446,7 @@
   initNav();
   initHeader();
   initFlow();
-  initDolmShots();
+  initShotSwaps();
   initLanguages();
   initCopyLinks();
 })();
