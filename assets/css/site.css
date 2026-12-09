@@ -3102,3 +3102,64 @@ html:not(.js) .care__shot:first-child {
     display: block;
   }
 }
+
+/* Sicherheit: Felder in voller Breite, Logo-Block darunter */
+.trust.section--panel .trust__grid {
+  display: block;
+}
+
+.trust.section--panel .trust__body {
+  display: block;
+}
+
+.trust.section--panel .trust__anchor {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  text-align: center;
+  margin-top: clamp(3.5rem, 7vw, 5rem);
+  padding-top: clamp(2.5rem, 5vw, 3.5rem);
+  border-top: 1px solid rgba(232, 236, 243, 0.12);
+}
+
+.trust.section--panel .trust__mark {
+  width: clamp(7rem, 10vw, 9rem);
+}
+
+.trust__anchor-copy {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+}
+
+.trust .trust__anchor-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--panel-text);
+}
+
+.trust__anchor-copy .trust__note {
+  max-width: 36rem;
+}
+
+@media (min-width: 900px) {
+  .ai-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .trust.section--panel .trust__anchor {
+    grid-template-columns: auto minmax(0, 1fr);
+    justify-items: start;
+    align-items: center;
+    gap: clamp(2rem, 4vw, 3.5rem);
+    text-align: left;
+  }
+
+  .trust__anchor-copy {
+    justify-items: start;
+  }
+}
