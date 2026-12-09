@@ -3013,3 +3013,92 @@ html:not(.js) .care__shot:first-child {
     width: min(16.5rem, calc((100vh - var(--header-h) - 10rem) / 2.3));
   }
 }
+
+/* ---------- 14.12 Sicherheit als Navy-Fläche: KI unterstützt – der Mensch entscheidet ---------- */
+
+.trust.section--panel .trust__note {
+  color: rgba(232, 236, 243, 0.74);
+}
+
+.trust.section--panel .trust__mark {
+  border-color: rgba(232, 236, 243, 0.14);
+}
+
+.trust.section--panel .btn--secondary {
+  color: var(--panel-text);
+  border-color: rgba(232, 236, 243, 0.32);
+}
+
+.trust.section--panel .btn--secondary:hover {
+  background: rgba(232, 236, 243, 0.08);
+  border-color: rgba(232, 236, 243, 0.6);
+}
+
+.trust .trust__subtitle {
+  margin-top: 0.5rem;
+  font-size: clamp(1.5rem, 2.6vw, 2.125rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+  color: var(--panel-text);
+}
+
+.ai-cards {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.ai-card {
+  padding: 1.5rem;
+  border: 1px solid rgba(232, 236, 243, 0.1);
+  border-radius: var(--radius);
+  background: rgba(232, 236, 243, 0.05);
+}
+
+.ai-card__icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--orange-500);
+  color: var(--navy-900);
+}
+
+.ai-card__icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.trust .ai-card__name {
+  margin-top: 1rem;
+  margin-bottom: 0;
+  font-size: 1.1875rem;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--panel-text);
+}
+
+.ai-card__text {
+  margin-top: 0.5rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: rgba(232, 236, 243, 0.74);
+}
+
+@media (min-width: 640px) {
+  .ai-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .trust.section--panel .trust__grid {
+    align-items: center;
+  }
+
+  .trust.section--panel .trust__body {
+    display: block;
+  }
+}
