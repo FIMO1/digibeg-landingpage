@@ -3163,3 +3163,16 @@ html:not(.js) .care__shot:first-child {
     justify-items: start;
   }
 }
+
+/* Sicherheit: Felder ohne Kacheln, Icon und Text freistehend */
+.trust .ai-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.trust .ai-cards {
+  gap: 2.5rem 3rem;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
+}
